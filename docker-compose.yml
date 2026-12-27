@@ -1,0 +1,17 @@
+services:
+  mihome-agent:
+    build: .
+    container_name: mihome-agent
+    restart: unless-stopped
+    environment:
+      - TZ=Asia/Shanghai
+      - LOG_LEVEL=INFO
+      - CONTROL_PIN=123456  # 请修改为你自己的 6 位管理密码
+    ports:
+      - "8099:8099"
+      - "18830:18830"
+    volumes:
+      - ./config.json:/data/config.json
+      - ./.secrets:/data/.secrets
+      - ./app:/app/app
+      - ./main.py:/app/main.py

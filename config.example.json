@@ -1,0 +1,31 @@
+{
+  "dry_run": true,
+  "auto_control_enabled": true,
+  "poll_interval_sec": 30,
+  "temp_1_room": 42,
+  "temp_2_rooms": 46,
+  "temp_3plus_rooms": 48,
+  "manual_temp_override": false,
+  "manual_target_temp": 45,
+  "all_closed_delay_sec": 180,
+  "any_open_delay_sec": 120,
+  "min_season_switch_interval_sec": 600,
+  "min_temp_change_interval_sec": 180,
+  "offline_fallback_delay_sec": 1800,
+  "heating_season_window_sec": 86400,
+  "offline_fallback_temp": 45,
+  "boiler_mode": "mqtt_relay",
+  "boiler_device_id": 10000,
+  "boiler_base_url": "https://dszk.devotiongroup.com",
+  "mqtt_listen_host": "0.0.0.0",
+  "mqtt_listen_port": 18830,
+  "mqtt_upstream_host": "WGE6O70WRE.iotcloud.tencentdevices.com",
+  "mqtt_upstream_port": 1883,
+  "mqtt_product_id": "WGE6O70WRE",
+  "mqtt_device_sn": "sd-00000000",
+  "thermostat_models": [
+    "scdvb.airrtc.sc8601"
+  ],
+  "web_host": "0.0.0.0",
+  "web_port": 8099
+}
