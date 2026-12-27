@@ -1,0 +1,14 @@
+# Secrets, personal inventory & local captures
+.secrets/
+history/
+docs/mijia_thermostats_inventory.json
+*.har
+*.HAR
+.env
+*.json.bak
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
